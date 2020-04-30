@@ -1,1 +1,5 @@
-Welcome to the php-nin wiki!
+Welcome to the wiki.
+
+```
+// todo: add explanations for each country's nin structure
+```
